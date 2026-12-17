@@ -59,7 +59,7 @@ Puis, dans Jupyter : *Noyau → Redémarrer et tout exécuter*. Le notebook lit 
 
 ## Usage de l'IA
 
-Un assistant IA (Gemini) a été utilisé pour aider à structurer le notebook selon les étapes du cours, vérifier la syntaxe Python (`pandas`, `matplotlib`, `seaborn`, `scipy`, `statsmodels`) pour les graphiques et tests statistiques, et relire la mise en forme du `README.md`. Claude a ensuite été utilisé pour vérifier la conformité du rendu aux consignes, adapter le chargement et les noms de variables au fichier du catalogue (`catalogue/bechdel/donnees.csv`) et signaler une erreur de chiffres dans la discussion de la variable confondante (partie 4), que nous avons corrigée. Claude a aussi installé les bibliothèques, exécuté le notebook en entier et préparé les commits de mise en forme du dépôt. Pour suivre les noms de colonnes du fichier du catalogue, Claude a reformulé les paragraphes de la partie 1 (préparation) et de la partie 3 (modalités rares), et ajouté une nuance sur les années 1970–1980 dans la partie 4. Les autres interprétations ont été rédigées par nous. Nous avons relu et vérifié l'ensemble des chiffres et des modifications.
+Un assistant IA (Gemini) a été utilisé pour structurer le notebook et corriger la syntaxe Python des graphiques et des tests. Claude a été utilisé pour vérifier la conformité du rendu aux consignes, adapter les noms de variables au fichier du catalogue et signaler une erreur de chiffres dans la partie 4, que nous avons corrigée. Claude avait aussi reformulé certains paragraphes des parties 1, 3 et 4 : nous les avons réécrits nous-mêmes. Toutes les interprétations finales sont les nôtres
 
 ## Sources
 
